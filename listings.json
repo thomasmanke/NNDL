@@ -7,7 +7,8 @@
     "listing": "/lectures/03_ConvolutionalNeuralNetworks/index.html",
     "items": [
       "/lectures/03_ConvolutionalNeuralNetworks/01_CNN_Intro.html",
-      "/lectures/03_ConvolutionalNeuralNetworks/02_CNN_Convolutions.html"
+      "/lectures/03_ConvolutionalNeuralNetworks/02_CNN_Convolutions.html",
+      "/lectures/03_ConvolutionalNeuralNetworks/03_CNN_Implementation.html"
     ]
   },
   {
@@ -22,7 +23,8 @@
     "listing": "/projects/index.html",
     "items": [
       "/projects/01_MachineLearning.html",
-      "/projects/02_DeepNeuralNetworks.html"
+      "/projects/02_DeepNeuralNetworks.html",
+      "/projects/03_ConvolutionalNeuralNetworks.html"
     ]
   },
   {

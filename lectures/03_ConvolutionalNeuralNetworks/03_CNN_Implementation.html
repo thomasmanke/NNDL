@@ -697,21 +697,21 @@ Note
 <span id="cb11-33"><a href="#cb11-33"></a>    <span class="bu">print</span>(<span class="ss">f"Epoch </span><span class="sc">{</span>epoch<span class="op">+</span><span class="dv">1</span><span class="sc">}</span><span class="ss">: train_loss=</span><span class="sc">{</span>train_loss<span class="sc">:.4f}</span><span class="ss">, val_loss=</span><span class="sc">{</span>val_loss<span class="sc">:.4f}</span><span class="ss">"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code>Epoch 1: train_loss=2.1322, val_loss=1.9303
-Epoch 2: train_loss=1.8212, val_loss=1.7868
-Epoch 3: train_loss=1.6626, val_loss=1.6509
-Epoch 4: train_loss=1.5225, val_loss=1.5582
-Epoch 5: train_loss=1.4033, val_loss=1.5446
-Epoch 6: train_loss=1.3341, val_loss=1.5038
-Epoch 7: train_loss=1.2484, val_loss=1.4819
-Epoch 8: train_loss=1.1981, val_loss=1.4808
-Epoch 9: train_loss=1.1042, val_loss=1.4888
-Epoch 10: train_loss=1.0750, val_loss=1.4645
-Epoch 11: train_loss=1.0078, val_loss=1.5161
-Epoch 12: train_loss=0.9408, val_loss=1.4927
-Epoch 13: train_loss=0.8961, val_loss=1.4778
-Epoch 14: train_loss=0.8355, val_loss=1.5318
-Epoch 15: train_loss=0.7842, val_loss=1.5307</code></pre>
+<pre><code>Epoch 1: train_loss=1.9996, val_loss=1.8288
+Epoch 2: train_loss=1.7158, val_loss=1.7148
+Epoch 3: train_loss=1.5568, val_loss=1.5901
+Epoch 4: train_loss=1.4433, val_loss=1.5861
+Epoch 5: train_loss=1.3511, val_loss=1.5128
+Epoch 6: train_loss=1.2530, val_loss=1.5642
+Epoch 7: train_loss=1.1852, val_loss=1.5062
+Epoch 8: train_loss=1.1044, val_loss=1.5145
+Epoch 9: train_loss=1.0328, val_loss=1.5142
+Epoch 10: train_loss=0.9324, val_loss=1.5309
+Epoch 11: train_loss=0.8721, val_loss=1.5136
+Epoch 12: train_loss=0.8072, val_loss=1.5314
+Epoch 13: train_loss=0.7365, val_loss=1.5366
+Epoch 14: train_loss=0.7001, val_loss=1.5903
+Epoch 15: train_loss=0.6340, val_loss=1.5936</code></pre>
 </div>
 </div>
 </section>
@@ -719,7 +719,7 @@ Epoch 15: train_loss=0.7842, val_loss=1.5307</code></pre>
 <h2 class="anchored" data-anchor-id="save-model">Save Model</h2>
 <p>Since training is expensive we want to safe the model and history.</p>
 <p>In real application we would also <strong>save checkpoints</strong> during training.</p>
-<div id="56026387" class="cell" data-execution_count="7">
+<div id="0c2b3049" class="cell" data-execution_count="7">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb13"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1"></a><span class="im">from</span> pathlib <span class="im">import</span> Path</span>
