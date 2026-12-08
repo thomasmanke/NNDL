@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Thomas Manke">
-<meta name="dcterms.date" content="2026-07-02">
+<meta name="dcterms.date" content="2026-12-08">
 <meta name="description" content="CIFAR-10 classification with simple CNN">
 
 <title>Implementation – Neural Networks and Deep Learning</title>
@@ -405,7 +405,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">July 2, 2026</p>
+      <p class="date">December 8, 2026</p>
     </div>
   </div>
   
@@ -697,21 +697,21 @@ Note
 <span id="cb11-33"><a href="#cb11-33"></a>    <span class="bu">print</span>(<span class="ss">f"Epoch </span><span class="sc">{</span>epoch<span class="op">+</span><span class="dv">1</span><span class="sc">}</span><span class="ss">: train_loss=</span><span class="sc">{</span>train_loss<span class="sc">:.4f}</span><span class="ss">, val_loss=</span><span class="sc">{</span>val_loss<span class="sc">:.4f}</span><span class="ss">"</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </details>
 <div class="cell-output cell-output-stdout">
-<pre><code>Epoch 1: train_loss=1.9976, val_loss=1.8218
-Epoch 2: train_loss=1.6466, val_loss=1.6432
-Epoch 3: train_loss=1.4507, val_loss=1.5923
-Epoch 4: train_loss=1.3140, val_loss=1.5355
-Epoch 5: train_loss=1.1977, val_loss=1.5166
-Epoch 6: train_loss=1.1136, val_loss=1.5458
-Epoch 7: train_loss=1.0075, val_loss=1.4688
-Epoch 8: train_loss=0.9390, val_loss=1.4926
-Epoch 9: train_loss=0.8545, val_loss=1.5010
-Epoch 10: train_loss=0.7886, val_loss=1.5140
-Epoch 11: train_loss=0.6955, val_loss=1.6212
-Epoch 12: train_loss=0.6557, val_loss=1.5981
-Epoch 13: train_loss=0.6047, val_loss=1.6463
-Epoch 14: train_loss=0.5238, val_loss=1.7027
-Epoch 15: train_loss=0.4724, val_loss=1.7376</code></pre>
+<pre><code>Epoch 1: train_loss=2.1322, val_loss=1.9303
+Epoch 2: train_loss=1.8212, val_loss=1.7868
+Epoch 3: train_loss=1.6626, val_loss=1.6509
+Epoch 4: train_loss=1.5225, val_loss=1.5582
+Epoch 5: train_loss=1.4033, val_loss=1.5446
+Epoch 6: train_loss=1.3341, val_loss=1.5038
+Epoch 7: train_loss=1.2484, val_loss=1.4819
+Epoch 8: train_loss=1.1981, val_loss=1.4808
+Epoch 9: train_loss=1.1042, val_loss=1.4888
+Epoch 10: train_loss=1.0750, val_loss=1.4645
+Epoch 11: train_loss=1.0078, val_loss=1.5161
+Epoch 12: train_loss=0.9408, val_loss=1.4927
+Epoch 13: train_loss=0.8961, val_loss=1.4778
+Epoch 14: train_loss=0.8355, val_loss=1.5318
+Epoch 15: train_loss=0.7842, val_loss=1.5307</code></pre>
 </div>
 </div>
 </section>
@@ -719,7 +719,7 @@ Epoch 15: train_loss=0.4724, val_loss=1.7376</code></pre>
 <h2 class="anchored" data-anchor-id="save-model">Save Model</h2>
 <p>Since training is expensive we want to safe the model and history.</p>
 <p>In real application we would also <strong>save checkpoints</strong> during training.</p>
-<div id="e82a7e40" class="cell" data-execution_count="7">
+<div id="56026387" class="cell" data-execution_count="7">
 <details open="" class="code-fold">
 <summary>Code</summary>
 <div class="sourceCode cell-code" id="cb13"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href="#cb13-1"></a><span class="im">from</span> pathlib <span class="im">import</span> Path</span>

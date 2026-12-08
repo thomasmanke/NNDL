@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Thomas Manke">
-<meta name="dcterms.date" content="2026-07-24">
+<meta name="dcterms.date" content="2026-12-02">
 <meta name="description" content="feature extraction in 1D and 2D">
 
 <title>Convolutions – Neural Networks and Deep Learning</title>
@@ -431,7 +431,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">July 24, 2026</p>
+      <p class="date">December 2, 2026</p>
     </div>
   </div>
   
@@ -480,7 +480,7 @@ window.Quarto = {
 <span id="cb1-11"><a href="#cb1-11"></a>sigma <span class="op">=</span> <span class="dv">1</span></span>
 <span id="cb1-12"><a href="#cb1-12"></a>g1 <span class="op">=</span> np.exp(<span class="op">-</span>(xk<span class="op">**</span><span class="dv">2</span>)<span class="op">/</span>(<span class="dv">2</span><span class="op">*</span>sigma<span class="op">**</span><span class="dv">2</span>))<span class="op">;</span> </span>
 <span id="cb1-13"><a href="#cb1-13"></a>g1 <span class="op">=</span> g1 <span class="op">/</span> g1.<span class="bu">sum</span>()             <span class="co"># Gaussian for smoothing/averaging</span></span>
-<span id="cb1-14"><a href="#cb1-14"></a>g2 <span class="op">=</span> np.array([<span class="op">-</span><span class="dv">1</span>, <span class="dv">1</span>])         <span class="co"># 1st derivative</span></span>
+<span id="cb1-14"><a href="#cb1-14"></a>g2 <span class="op">=</span> np.array([<span class="dv">1</span>, <span class="op">-</span><span class="dv">1</span>])         <span class="co"># 1st derivative</span></span>
 <span id="cb1-15"><a href="#cb1-15"></a>g3 <span class="op">=</span> np.array([<span class="dv">1</span>, <span class="op">-</span><span class="dv">2</span>, <span class="dv">1</span>])      <span class="co"># 2nd derivative (Laplacian)</span></span>
 <span id="cb1-16"><a href="#cb1-16"></a>g4 <span class="op">=</span> np.array([<span class="op">-</span><span class="dv">1</span>, <span class="dv">2</span>, <span class="op">-</span><span class="dv">1</span>])     <span class="co"># High-pass filter (sharpening)</span></span>
 <span id="cb1-17"><a href="#cb1-17"></a></span>
@@ -517,7 +517,7 @@ window.Quarto = {
 <span id="cb1-48"><a href="#cb1-48"></a>plt.plot(x, f1)<span class="op">;</span> </span>
 <span id="cb1-49"><a href="#cb1-49"></a>plt.bar(x[[<span class="dv">99</span>,<span class="dv">100</span>]], g2<span class="op">/</span><span class="dv">20</span>, color<span class="op">=</span><span class="st">"orange"</span>,width<span class="op">=</span><span class="fl">0.05</span>)</span>
 <span id="cb1-50"><a href="#cb1-50"></a>plt.axhline(y<span class="op">=</span><span class="dv">0</span>, linestyle<span class="op">=</span><span class="st">"--"</span>)</span>
-<span id="cb1-51"><a href="#cb1-51"></a>plt.title(<span class="st">"Change Detection: f1 = fs * D </span><span class="ch">\n</span><span class="st"> 1st derivative D = [-1, +1]"</span>, fontsize<span class="op">=</span>fsize)</span>
+<span id="cb1-51"><a href="#cb1-51"></a>plt.title(<span class="st">"Change Detection: f1 = fs * D </span><span class="ch">\n</span><span class="st"> 1st derivative D = [+1, -1]"</span>, fontsize<span class="op">=</span>fsize)</span>
 <span id="cb1-52"><a href="#cb1-52"></a></span>
 <span id="cb1-53"><a href="#cb1-53"></a>plt.subplot(<span class="dv">4</span>,<span class="dv">1</span>,<span class="dv">4</span>)</span>
 <span id="cb1-54"><a href="#cb1-54"></a>plt.plot(x, f2)<span class="op">;</span> </span>
@@ -1342,7 +1342,7 @@ Note
 <span id="cb5-56"><a href="#cb5-56"></a>sigma <span class="op">=</span> <span class="dv">1</span></span>
 <span id="cb5-57"><a href="#cb5-57"></a>g1 <span class="op">=</span> np.exp(<span class="op">-</span>(xk<span class="op">**</span><span class="dv">2</span>)<span class="op">/</span>(<span class="dv">2</span><span class="op">*</span>sigma<span class="op">**</span><span class="dv">2</span>))<span class="op">;</span> </span>
 <span id="cb5-58"><a href="#cb5-58"></a>g1 <span class="op">=</span> g1 <span class="op">/</span> g1.<span class="bu">sum</span>()             <span class="co"># Gaussian for smoothing/averaging</span></span>
-<span id="cb5-59"><a href="#cb5-59"></a>g2 <span class="op">=</span> np.array([<span class="op">-</span><span class="dv">1</span>, <span class="dv">1</span>])         <span class="co"># 1st derivative</span></span>
+<span id="cb5-59"><a href="#cb5-59"></a>g2 <span class="op">=</span> np.array([<span class="dv">1</span>, <span class="op">-</span><span class="dv">1</span>])         <span class="co"># 1st derivative</span></span>
 <span id="cb5-60"><a href="#cb5-60"></a>g3 <span class="op">=</span> np.array([<span class="dv">1</span>, <span class="op">-</span><span class="dv">2</span>, <span class="dv">1</span>])      <span class="co"># 2nd derivative (Laplacian)</span></span>
 <span id="cb5-61"><a href="#cb5-61"></a>g4 <span class="op">=</span> np.array([<span class="op">-</span><span class="dv">1</span>, <span class="dv">2</span>, <span class="op">-</span><span class="dv">1</span>])     <span class="co"># High-pass filter (sharpening)</span></span>
 <span id="cb5-62"><a href="#cb5-62"></a></span>
@@ -1379,7 +1379,7 @@ Note
 <span id="cb5-93"><a href="#cb5-93"></a>plt.plot(x, f1)<span class="op">;</span> </span>
 <span id="cb5-94"><a href="#cb5-94"></a>plt.bar(x[[<span class="dv">99</span>,<span class="dv">100</span>]], g2<span class="op">/</span><span class="dv">20</span>, color<span class="op">=</span><span class="st">"orange"</span>,width<span class="op">=</span><span class="fl">0.05</span>)</span>
 <span id="cb5-95"><a href="#cb5-95"></a>plt.axhline(y<span class="op">=</span><span class="dv">0</span>, linestyle<span class="op">=</span><span class="st">"--"</span>)</span>
-<span id="cb5-96"><a href="#cb5-96"></a>plt.title(<span class="st">"Change Detection: f1 = fs * D </span><span class="ch">\n</span><span class="st"> 1st derivative D = [-1, +1]"</span>, fontsize<span class="op">=</span>fsize)</span>
+<span id="cb5-96"><a href="#cb5-96"></a>plt.title(<span class="st">"Change Detection: f1 = fs * D </span><span class="ch">\n</span><span class="st"> 1st derivative D = [+1, -1]"</span>, fontsize<span class="op">=</span>fsize)</span>
 <span id="cb5-97"><a href="#cb5-97"></a></span>
 <span id="cb5-98"><a href="#cb5-98"></a>plt.subplot(<span class="dv">4</span>,<span class="dv">1</span>,<span class="dv">4</span>)</span>
 <span id="cb5-99"><a href="#cb5-99"></a>plt.plot(x, f2)<span class="op">;</span> </span>
