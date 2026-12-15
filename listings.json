@@ -40,7 +40,10 @@
   },
   {
     "listing": "/lectures/04_GenerativeModels/index.html",
-    "items": []
+    "items": [
+      "/lectures/04_GenerativeModels/03_AdversarialAttacks_and_GANs.html",
+      "/lectures/04_GenerativeModels/04_GAN.html"
+    ]
   },
   {
     "listing": "/lectures/02_NeuralNetworks/index.html",
